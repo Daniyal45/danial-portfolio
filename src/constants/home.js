@@ -70,7 +70,7 @@ export const SKILLS = {
     {
       title: "Architecture",
       display: "chips",
-      items: ["WebSockets", "Redux", "Jotai", "Webpack", "REST API", "Dockers", "AI Integration", "RAG"],
+      items: ["WebSockets", "Redux", "Jotai", "Webpack", "REST API", "Docker", "AI Integration", "RAG"],
       highlighted: [],
     },
     {
@@ -179,7 +179,7 @@ export const PROJECTS = [
     company: "Amaxza",
     logo: { src: "/images/seat-menu/sm_logo.png", width: 750, height: 198 },
     role: "Front-End Software Developer",
-    tech: ["React JS", "Material UI", "ApexCharts", "WebSockets", "Dockers", "REST API", "JavaScript", "CSS", "HTML"],
+    tech: ["React JS", "Material UI", "ApexCharts", "WebSockets", "Docker", "REST API", "JavaScript", "CSS", "HTML"],
     description: [
       "I worked as a Front-End Software Developer on Seat Menu, a web-based platform that combines food business management with in-seat food ordering. The platform serves businesses operating across stadiums, theatres, cinemas, and sports grounds, allowing customers to browse menus and place food orders directly from their seats.",
       "My primary focus was frontend development, building interfaces for both the business management portal and the customer-facing ordering application. The business portal follows a hierarchical structure of venues, brands, branches, and menus, giving business owners a centralized way to manage their operations across multiple locations.",
