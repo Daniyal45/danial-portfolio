@@ -70,7 +70,7 @@ export const SKILLS = {
     {
       title: "Architecture",
       display: "chips",
-      items: ["WebSockets", "Redux", "Jotai", "Webpack", "REST API", "AI Integration", "RAG"],
+      items: ["WebSockets", "Redux", "Jotai", "Webpack", "REST API", "Dockers", "AI Integration", "RAG"],
       highlighted: [],
     },
     {
@@ -104,7 +104,7 @@ export const PROJECTS = [
     company: "Saudia Private Aviation",
     logo: { src: "/images/spa/spa_logo.png", width: 750, height: 203 },
     role: "Lead Software Engineer",
-    tech: ["Next JS", "React JS", "Jotai", "Python", "Google Analytics", "REST API", "i18next", "TypeScript", "JavaScript", "CSS", "HTML"],
+    tech: ["Next JS", "React JS", "Jotai", "Python", "Google Analytics", "AI Chatbot", "REST API", "i18next", "TypeScript", "JavaScript", "CSS", "HTML"],
     description: [
       "I worked on revamping the Saudia Private Aviation website, rebuilding its frontend to match the company's updated branding, new logo, and overall visual direction. My main focus was improving the existing UI, refining the user experience, and making the website more responsive and maintainable.",
       "Using React.js and Next.js, I developed the website's core pages, built reusable components, and implemented interactive features. I also worked on application state management with Jotai and integrated REST APIs to connect the frontend with backend services.",
@@ -179,7 +179,7 @@ export const PROJECTS = [
     company: "Amaxza",
     logo: { src: "/images/seat-menu/sm_logo.png", width: 750, height: 198 },
     role: "Front-End Software Developer",
-    tech: ["React JS", "Material UI", "ApexCharts", "WebSockets", "REST API", "JavaScript", "CSS", "HTML"],
+    tech: ["React JS", "Material UI", "ApexCharts", "WebSockets", "Dockers", "REST API", "JavaScript", "CSS", "HTML"],
     description: [
       "I worked as a Front-End Software Developer on Seat Menu, a web-based platform that combines food business management with in-seat food ordering. The platform serves businesses operating across stadiums, theatres, cinemas, and sports grounds, allowing customers to browse menus and place food orders directly from their seats.",
       "My primary focus was frontend development, building interfaces for both the business management portal and the customer-facing ordering application. The business portal follows a hierarchical structure of venues, brands, branches, and menus, giving business owners a centralized way to manage their operations across multiple locations.",
